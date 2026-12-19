@@ -5,7 +5,7 @@ import torch
 import torch.nn as nn
 
 from src.models.RT import RTHFWrapper, RTConfig
-from embeddings import create_embedder, EmbeddingConfig
+from src.representation.embedder import create_embedder, EmbeddingConfig
 from src.models.RL import RL
 from src.utils.tokenizer import ResidueTokenizer
 
